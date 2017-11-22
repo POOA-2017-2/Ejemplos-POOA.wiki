@@ -1,4 +1,4 @@
-# I. Manual para el jugador (usuario-alumno).
+# I. Manual para el jugador (USUARIO-CLIENTE).
 
 ## I.1 Introducción.
 
@@ -8,7 +8,7 @@
 
 ## I.4 FAQ y resolución de problemas.
 
-# II. Manual para el administrador (usuario-profesor).
+# II. Manual para el administrador (USUARIO-ADMINISTRADOR).
 
 ## II.1 Introducción.
 
