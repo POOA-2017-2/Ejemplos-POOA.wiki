@@ -9,8 +9,8 @@
 
 PLANTILLA HISTORIA DE USUARIO: Yo como un **[Rol]**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
 
-## II.1 Historias de usuario-profesor
-* Yo como un **profesor-administrador**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
+## II.1 Historias de usuario-administrador
+* Yo como un **ADMINISTRADOR**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
 
-## II.2 Historias de usuario-alumno
-* Yo como un **alumno-jugador**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
+## II.2 Historias de usuario-cliente
+* Yo como un **CLIENTE**, necesito **[Descripción de la funcionalidad]**, con la finalidad de **[Descripción de la consecuencia]**.
